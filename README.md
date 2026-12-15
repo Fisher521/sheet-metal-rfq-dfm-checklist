@@ -1,0 +1,61 @@
+# Sheet Metal RFQ & DFM Checklist (Drawing-Based Fabrication)
+
+An open-source engineering and procurement checklist for preparing complete, quotable **custom sheet metal fabrication RFQ packages** — covering low-volume prototypes (1–50 pcs), welded machine enclosures, pilot runs, and repeat OEM batches.
+
+> **Interactive version (no login required):** [Steadfab RFQ Scope Checklist Tool](https://steadfab.com/tools/rfq-checklist) — generate a copyable plain-text RFQ scope summary in your browser.
+
+---
+
+## Why This Repo Exists
+
+Most quotation delays and unexpected revision costs in custom sheet metal fabrication do not come from cutting or bending complexity — they come from missing RFQ inputs:
+
+- 3D STEP sent without a 2D PDF showing **tolerances, threads, or PEM/hardware callouts**
+- Generic material notes (`"aluminum"`, `"stainless"`) without **alloy grade or thickness**
+- Unclear **surface finish boundaries** (cosmetic side, RAL/gloss spec, ground-stud masking, outsourced batch minimums)
+- Missing **prototype vs. repeat batch quantities** (which changes tooling, nesting, and setup amortization)
+
+Use the templates in this repository to standardize your RFQ package before sending drawings to any sheet metal supplier.
+
+---
+
+## What's Included
+
+| File | Purpose |
+| :--- | :--- |
+| [`checklists/rfq-package-checklist.md`](checklists/rfq-package-checklist.md) | Copy-paste Markdown checklist for Jira, GitHub Issues, or RFQ emails |
+| [`checklists/bom-and-finish-template.csv`](checklists/bom-and-finish-template.csv) | Clean multi-part BOM & surface finish spreadsheet template (with 2 generic example rows) |
+| [`checklists/fai-and-enclosure-inspection-points.md`](checklists/fai-and-enclosure-inspection-points.md) | First Article Inspection (FAI) & welded enclosure interface checklist (doors, hinges, flatness, masking) |
+
+---
+
+## Quick 6-Point RFQ Readiness Check
+
+| Area | Minimum Inputs for an Accurate Quote | Common Misses That Stall Quotes |
+| :--- | :--- | :--- |
+| **1. Drawing Package** | Native/neutral 3D (`STEP`/`IGES`) + 2D `PDF` per part + revision code | Sending STEP only (missing thread/tolerance/bend notes) |
+| **2. Material & Thickness** | Exact alloy grade (e.g., `5052-H32`, `SUS304`, `SPCC`) + nominal thickness | Writing "2mm steel" without specifying CRS vs. HRS vs. galvanized |
+| **3. Quantity Tiers** | Prototype/sample qty + expected pilot or annual repeat volume | Quoting 2 pcs without noting whether 50 pcs/quarter follows |
+| **4. Critical Interfaces** | Functional datums, mating holes, door/frame clearances, hardware list | Applying tight CNC tolerances (`±0.05 mm`) globally to bent flanges |
+| **5. Surface Finish** | Finish type (powder coat, anodize, brush, passivation), RAL/color, cosmetic face, masking areas | Omitting grounding-stud/thread masking or assuming small-lot specialty finishes have no batch minimum |
+| **6. Delivery & Packaging** | Target destination city/port, Incoterms preference (`EXW`/`FOB`/`DAP`), export crating needs | Leaving oversized welded frames unspecified for flat-pack vs. fully welded shipping |
+
+---
+
+## Reference Engineering Guides
+
+Maintained alongside the technical guides at **[Steadfab](https://steadfab.com)** (drawing-based custom sheet metal fabrication in Suzhou, China):
+
+- [Low-Volume Sheet Metal Fabrication from Drawings (1–50 pcs)](https://steadfab.com/guides/low-volume-sheet-metal-fabrication-from-drawings)
+- [OEM Machine Enclosure FAI, Tolerances & Door/Panel Interfaces](https://steadfab.com/guides/oem-machine-enclosure-fai-and-tolerances)
+- [Sheet Metal Surface Finishing & Outsourcing Boundaries](https://steadfab.com/guides/sheet-metal-surface-finishing-outsourcing-boundaries)
+- [Custom Machine Enclosures & Welded Frames](https://steadfab.com/products/machine-enclosure)
+- [Interactive No-Login RFQ Checklist Tool](https://steadfab.com/tools/rfq-checklist)
+
+---
+
+## Contributing & License
+
+Pull requests for additional DFM checkpoints (e.g., weld-distortion callouts, PEM hardware clearance tables, or regional export packaging notes) are welcome.
+
+Licensed under the [MIT License](LICENSE).

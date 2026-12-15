@@ -1,0 +1,3 @@
+part_number,revision,description,qty_prototype,qty_pilot,qty_annual_est,material_grade,thickness_mm,key_processes,hardware_list,surface_finish_spec,masking_required,critical_dimensions_note,packaging_requirement
+EXAMPLE-01,Rev A,Control cabinet front door panel,2,10,60,SPCC (CRS),2.0,"Laser cut, CNC bend, spot weld stiffener","4x M5x15 PEM studs; 2x concealed hinges",Powder coat RAL 7035 fine texture,"Mask grounding stud and hinge mounting bosses","Door flatness <= 1.5mm; latch cutout +/-0.2mm",Foam-interleaved export plywood crate
+EXAMPLE-02,Rev B,Sensor mounting bracket,5,25,200,SUS304,3.0,"Laser cut, CNC bend, deburr",None,Raw deburred / passivated,No,"Mounting slot pitch 40.0 +/-0.15mm",Individual PE bag in double-wall carton
