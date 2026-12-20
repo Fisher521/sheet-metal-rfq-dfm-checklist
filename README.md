@@ -26,6 +26,8 @@ Use the templates in this repository to standardize your RFQ package before send
 | [`checklists/rfq-package-checklist.md`](checklists/rfq-package-checklist.md) | Copy-paste Markdown checklist for Jira, GitHub Issues, or RFQ emails |
 | [`checklists/bom-and-finish-template.csv`](checklists/bom-and-finish-template.csv) | Clean multi-part BOM & surface finish spreadsheet template (with 2 generic example rows) |
 | [`checklists/fai-and-enclosure-inspection-points.md`](checklists/fai-and-enclosure-inspection-points.md) | First Article Inspection (FAI) & welded enclosure interface checklist (doors, hinges, flatness, masking) |
+| [`checklists/eu-cbam-50t-import-checklist.md`](checklists/eu-cbam-50t-import-checklist.md) | 2026 EU CBAM 50-tonne annual net-mass exemption checkpoints for small-batch steel/aluminium imports |
+| [`checklists/flat-pack-vs-welded-enclosure-rfq.md`](checklists/flat-pack-vs-welded-enclosure-rfq.md) | Flat-pack (knock-down) panel kit vs. fully welded enclosure RFQ & landed-freight checklist |
 
 ---
 
@@ -49,6 +51,9 @@ Maintained alongside the technical guides at **[Steadfab](https://steadfab.com)*
 - [Low-Volume Sheet Metal Fabrication from Drawings (1–50 pcs)](https://steadfab.com/guides/low-volume-sheet-metal-fabrication-from-drawings)
 - [OEM Machine Enclosure FAI, Tolerances & Door/Panel Interfaces](https://steadfab.com/guides/oem-machine-enclosure-fai-and-tolerances)
 - [Sheet Metal Surface Finishing & Outsourcing Boundaries](https://steadfab.com/guides/sheet-metal-surface-finishing-outsourcing-boundaries)
+- [EU CBAM 50-Tonne Exemption for Small-Batch Sheet Metal (2026)](https://steadfab.com/guides/eu-cbam-50-tonne-exemption-small-batch-sheet-metal)
+- [Instant-Quote Platforms vs. Direct China Sheet Metal Factory](https://steadfab.com/guides/instant-quote-platforms-vs-direct-china-sheet-metal-factory)
+- [Flat-Pack vs. Fully Welded Machine Enclosures for Export Shipping](https://steadfab.com/guides/flat-pack-knock-down-machine-enclosures-shipping-cost)
 - [Custom Machine Enclosures & Welded Frames](https://steadfab.com/products/machine-enclosure)
 - [Interactive No-Login RFQ Checklist Tool](https://steadfab.com/tools/rfq-checklist)
 
