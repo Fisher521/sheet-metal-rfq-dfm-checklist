@@ -55,7 +55,10 @@ Maintained alongside the technical guides at **[Steadfab](https://steadfab.com)*
 - [Instant-Quote Platforms vs. Direct China Sheet Metal Factory](https://steadfab.com/guides/instant-quote-platforms-vs-direct-china-sheet-metal-factory)
 - [Flat-Pack vs. Fully Welded Machine Enclosures for Export Shipping](https://steadfab.com/guides/flat-pack-knock-down-machine-enclosures-shipping-cost)
 - [Custom Machine Enclosures & Welded Frames](https://steadfab.com/products/machine-enclosure)
+- [Transferring Sheet Metal Parts to a Second Supplier in China](https://steadfab.com/guides/transferring-sheet-metal-parts-second-supplier-china)
 - [Interactive No-Login RFQ Checklist Tool](https://steadfab.com/tools/rfq-checklist)
+- [Flat-Pack Enclosure Freight & 2026 EU CBAM 50t Calculator](https://steadfab.com/tools/enclosure-freight-cbam-calculator)
+- [2-Page Suzhou Factory Capability Sheet PDF (14 mm SS/Al, ±0.2 mm, CNC Gantry)](https://steadfab.com/downloads/Steadfab-Suzhou-Capability-Sheet.pdf)
 
 ---
 
