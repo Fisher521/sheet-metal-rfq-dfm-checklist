@@ -28,6 +28,7 @@ Use the templates in this repository to standardize your RFQ package before send
 | [`checklists/fai-and-enclosure-inspection-points.md`](checklists/fai-and-enclosure-inspection-points.md) | First Article Inspection (FAI) & welded enclosure interface checklist (doors, hinges, flatness, masking) |
 | [`checklists/eu-cbam-50t-import-checklist.md`](checklists/eu-cbam-50t-import-checklist.md) | 2026 EU CBAM 50-tonne annual net-mass exemption checkpoints for small-batch steel/aluminium imports |
 | [`checklists/flat-pack-vs-welded-enclosure-rfq.md`](checklists/flat-pack-vs-welded-enclosure-rfq.md) | Flat-pack (knock-down) panel kit vs. fully welded enclosure RFQ & landed-freight checklist |
+| [`checklists/welded-frame-post-weld-gantry-machining-rfq.md`](checklists/welded-frame-post-weld-gantry-machining-rfq.md) | Post-weld CNC gantry machining datum, weld allowance & masking checklist for heavy machine bases |
 | [`calculators/sheet_metal_bend_calc.py`](calculators/sheet_metal_bend_calc.py) | Standalone Python CLI for air-bending allowance, bend deduction, flat blank length & DFM warnings |
 | [`calculators/eu_cbam_50t_estimator.py`](calculators/eu_cbam_50t_estimator.py) | Standalone Python CLI for 2026 EU CBAM 50t net-mass share & welded vs. flat-pack CBM planning |
 
@@ -57,6 +58,7 @@ Maintained alongside the technical guides at **[Steadfab](https://steadfab.com)*
 - [Instant-Quote Platforms vs. Direct China Sheet Metal Factory](https://steadfab.com/guides/instant-quote-platforms-vs-direct-china-sheet-metal-factory)
 - [Flat-Pack vs. Fully Welded Machine Enclosures for Export Shipping](https://steadfab.com/guides/flat-pack-knock-down-machine-enclosures-shipping-cost)
 - [Custom Machine Enclosures & Welded Frames](https://steadfab.com/products/machine-enclosure)
+- [CNC Gantry Machined Welded Machine Frames](https://steadfab.com/industries/cnc-gantry-machined-welded-frames)
 - [Custom Sheet Metal for Packaging Machinery OEMs](https://steadfab.com/industries/packaging-machinery-sheet-metal)
 - [Transferring Sheet Metal Parts to a Second Supplier in China](https://steadfab.com/guides/transferring-sheet-metal-parts-second-supplier-china)
 - [Lavorazione Lamiera su Disegno (IT — 1–50 pz)](https://steadfab.com/it/lavorazione-lamiera-taglio-laser-piegatura-su-disegno)
